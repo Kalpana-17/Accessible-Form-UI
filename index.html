@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Accessible Form UI</title>
+</head>
+<body>
+    <div class="form-container">
+        <form class="profile-form">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="What should we call you?">
+
+            <label for="email">Email</label>
+            <input 
+                type="email" 
+                id="email" 
+                placeholder="ex:johndoe@gmail.com"
+                aria-required="true"
+                aria-invalid="true"
+            >
+            <!-- <br>
+            <small class="error">Email is already taken</small> -->
+
+            <label for="password">Enter Password</label>
+            <input type="password" id="password" placeholder="xxxxxxxx">
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirm" placeholder="xxxxxxxx">
+            
+            <button type="submit" class="submit-btn">Update Profile</button>
+        </form>
+
+        <div class="profile">
+            <div class="progress-circle">
+                <svg width="150" height="150" viewBox="0 0 150 150">
+                    <circle
+                        class="circle-bg"
+                        cx="75"
+                        cy="75"
+                        r="60"
+                    ></circle>
+
+                    <circle
+                        class="circle-progress"
+                        cx="75"
+                        cy="75"
+                        r="60"
+                    ></circle>
+                </svg>
+                <span class="percentage">65%</span>
+            </div>
+            <p>Profile Completeness</p>
+
+            <ul class="profile-list">
+                <li class="done">Create Account</li>
+                <li class="done">Update Roadmap</li>
+                <li class="done">Setup Public Profile</li>
+                <li>Complete first project</li>
+                <li>Invite friends</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
